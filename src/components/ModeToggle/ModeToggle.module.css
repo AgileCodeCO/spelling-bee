@@ -1,0 +1,28 @@
+.container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.pill {
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 2px solid var(--color-primary);
+  background: transparent;
+  color: var(--color-primary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.pill.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.pill:hover:not(.active) {
+  background: rgba(0, 166, 81, 0.08);
+}
